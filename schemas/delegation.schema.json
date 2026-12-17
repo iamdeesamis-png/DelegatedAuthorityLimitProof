@@ -1,0 +1,1 @@
+{"type":"object","required":["actor","actions","max_value","max_depth","expires_at","revoked"],"additionalProperties":false}

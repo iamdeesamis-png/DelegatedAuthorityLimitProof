@@ -1,0 +1,5 @@
+Repo47 test evidence
+Command: .ci/run-tests.sh
+Result: PASS — 12/12 tests; compileall PASS.
+Coverage: valid chain; action/value/depth bounds; parent/child expiry; parent/child revocation cascade; action/value/expiry expansion; strict schema.
+Synthetic principals only; no real delegation or keys.

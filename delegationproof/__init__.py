@@ -1,0 +1,1 @@
+"""Synthetic delegated authority evaluator."""

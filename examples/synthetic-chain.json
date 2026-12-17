@@ -1,0 +1,1 @@
+[{"actor":"ROOT-SYN","actions":["read","write"],"max_value":100,"max_depth":3,"expires_at":100,"revoked":false},{"actor":"CHILD-SYN","actions":["read"],"max_value":40,"max_depth":2,"expires_at":80,"revoked":false}]
